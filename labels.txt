@@ -1,0 +1,10 @@
+0 Apel
+1 Alpukat
+2 Pisang
+3 Buah naga
+4 Delima
+5 Durian
+6 Anggur
+7 Jeruk
+8 Nanas
+9 Salak
